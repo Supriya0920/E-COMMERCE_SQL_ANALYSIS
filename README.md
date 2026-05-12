@@ -64,6 +64,13 @@ This project analyzes an e-commerce dataset using SQL to generate business insig
 <img width="1202" height="532" alt="Screenshot 2026-05-12 195909" src="https://github.com/user-attachments/assets/7a764ce7-082b-4012-b332-809b3f25e2d5" />
 <img width="1277" height="562" alt="Screenshot 2026-05-12 195938" src="https://github.com/user-attachments/assets/6d0bceb1-90f4-48ee-94b0-c6af1458aa06" />
 
+## SQL Skills Used
+
+- Joins (INNER JOIN)
+- Aggregations (SUM, AVG)
+- GROUP BY & HAVING
+- CASE Statements
+- Data Analysis Thinking
 ##  Conclusion
 
 This project demonstrates SQL skills and business analysis thinking for real-world scenarios.
